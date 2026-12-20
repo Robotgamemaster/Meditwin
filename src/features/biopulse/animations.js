@@ -1,0 +1,1 @@
+export const PULSE_MODES=[{id:"heart",name:"Heart cycle",description:"A simplified visual pulse representing contraction and relaxation."},{id:"breathing",name:"Breathing",description:"A simplified expansion and relaxation cycle representing ventilation."},{id:"muscle",name:"Muscle activation",description:"A visual contraction/relaxation demonstration."}];
